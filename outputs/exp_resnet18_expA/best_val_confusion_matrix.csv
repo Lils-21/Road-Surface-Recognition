@@ -1,0 +1,5 @@
+,pred_0_normal,pred_1_crack,pred_2_repair,pred_3_markline
+true_0_normal,53026,2082,563,466
+true_1_crack,319,1685,148,18
+true_2_repair,99,200,2651,40
+true_3_markline,50,84,10,2559
